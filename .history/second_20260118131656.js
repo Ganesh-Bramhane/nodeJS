@@ -1,0 +1,4 @@
+ganesh = {
+    name: "Ganesh",
+    agw
+}
